@@ -1,0 +1,16 @@
+# Exact package versions used to produce the results in the paper (Python 3.13.5).
+# For a looser install, use requirements.txt instead.
+lxml==6.0.2
+matplotlib==3.10.8
+numpy==2.4.3
+openpyxl==3.1.5
+pandas==3.0.1
+pykan==0.2.8
+pytest==9.0.3
+scikit-learn==1.8.0
+scipy==1.17.1
+seaborn==0.13.2
+shap==0.52.0
+sympy==1.14.0
+tabulate==0.10.0
+torch==2.10.0

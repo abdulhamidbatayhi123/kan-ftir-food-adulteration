@@ -1,0 +1,7 @@
+Model,Mean CV R²,Typical params,Closed-form equation,Per-feature functional shape,Intrinsic importance,Needs post-hoc explainer
+PLS,0.854,14104,Linear only,Linear only,Yes (coefficients),No (but linear)
+SVM,0.789,non-parametric,No,No,No,Yes
+RF,0.729,non-parametric,No,No,Partial (impurity),Yes
+MLP,0.836,7958,No,No,No,Yes
+CNN,0.669,19233,No,No,No,Yes
+KAN,0.827,820,Yes (nonlinear),Yes (learned curves),Yes (edge functions),No

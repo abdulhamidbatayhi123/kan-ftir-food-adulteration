@@ -1,0 +1,6 @@
+Comparison,diff,p_corrected,p_holm,sig_holm
+KAN vs PLS,-0.0522,0.3809,0.7617,False
+KAN vs SVM,-0.0219,0.6263,0.7617,False
+KAN vs RF,0.2906,0.1316,0.5263,False
+KAN vs MLP,-0.0881,0.166,0.5263,False
+KAN vs CNN,0.3143,0.0013,0.0067,True
