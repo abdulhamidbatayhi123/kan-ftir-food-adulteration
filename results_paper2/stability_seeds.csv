@@ -1,0 +1,31 @@
+Food,Seed,Spline_holdout_R2,Symbolic_holdout_R2,Selected_vars
+Olive oil,42,0.8488,0.834,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,7,0.8508,0.8542,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,13,0.8077,0.8456,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,50,0.8449,0.8474,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,100,0.8456,0.8341,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,123,0.845,0.8544,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,777,0.8462,0.8372,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,888,0.8367,0.8482,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Olive oil,999,0.8512,0.8638,x_1 x_2 x_3 x_4 x_5 x_7 x_8
+Olive oil,2024,0.8241,0.8383,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Coffee,42,0.9762,0.9721,x_1 x_2 x_3 x_4 x_7 x_8
+Coffee,7,0.9739,0.9743,x_1 x_2 x_3 x_4 x_5 x_7 x_8
+Coffee,13,0.9484,0.9612,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Coffee,50,0.9686,0.9737,x_1 x_2 x_3 x_4 x_5 x_7 x_8
+Coffee,100,0.976,0.9695,x_1 x_2 x_3 x_4 x_7
+Coffee,123,0.9749,0.9773,x_1 x_2 x_3 x_4 x_5 x_7
+Coffee,777,0.9749,0.9743,x_1 x_2 x_3 x_4 x_5 x_6 x_7
+Coffee,888,0.975,0.9727,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Coffee,999,0.9666,0.9718,x_1 x_2 x_3 x_4 x_5 x_7
+Coffee,2024,0.9733,0.971,x_1 x_2 x_3 x_4 x_7 x_8
+Fruit juice,42,0.6888,0.4684,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,7,0.4355,0.6288,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,13,0.7061,0.7345,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,50,0.6765,0.7472,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,100,0.6114,0.6325,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,123,0.7083,0.7165,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,777,0.7313,0.6759,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,888,0.6855,0.7273,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8
+Fruit juice,999,0.1161,,
+Fruit juice,2024,0.6566,0.6636,x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8

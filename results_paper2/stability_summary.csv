@@ -1,0 +1,4 @@
+Food,Top3_overlap_seeds,Top5_overlap_seeds,Spearman_seeds,Top3_overlap_folds,Spearman_folds,Top3_overlap_preproc,Spearman_preproc,Selection_frequency_over_10_seeds
+Olive oil,0.77,0.92,0.886,0.667,0.681,0.611,0.575,"{'x_1': 10, 'x_2': 10, 'x_3': 10, 'x_4': 10, 'x_5': 10, 'x_6': 9, 'x_7': 10, 'x_8': 10}"
+Coffee,0.711,0.769,0.693,0.5,0.279,0.556,0.437,"{'x_1': 10, 'x_2': 10, 'x_3': 10, 'x_4': 10, 'x_5': 7, 'x_6': 3, 'x_7': 10, 'x_8': 6}"
+Fruit juice,1.0,0.898,0.94,0.633,0.74,1.0,0.885,"{'x_1': 9, 'x_2': 9, 'x_3': 9, 'x_4': 9, 'x_5': 9, 'x_6': 9, 'x_7': 9, 'x_8': 9}"

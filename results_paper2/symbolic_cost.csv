@@ -1,0 +1,4 @@
+Food,Spline_R2_mean,Spline_R2_sd,Symbolic_R2_mean,Symbolic_R2_sd,Cost_of_symbolic_conversion
+Olive oil,0.8401,0.0132,0.8457,0.0094,-0.0056
+Coffee,0.9708,0.008,0.9718,0.0041,-0.001
+Fruit juice,0.6016,0.1805,0.6661,0.0811,-0.0645

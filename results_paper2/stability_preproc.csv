@@ -1,0 +1,13 @@
+Food,Preprocessing,Spline_holdout_R2,Symbolic_holdout_R2
+Olive oil,snv,0.8489,0.834
+Olive oil,sg1,0.7495,0.7698
+Olive oil,snv+sg1,0.7877,0.7783
+Olive oil,msc,0.8186,0.853
+Coffee,snv,0.9762,0.9721
+Coffee,sg1,0.9522,0.9553
+Coffee,snv+sg1,0.9682,0.9744
+Coffee,msc,0.9699,0.9641
+Fruit juice,snv,0.1835,-0.1096
+Fruit juice,sg1,0.6888,0.4678
+Fruit juice,snv+sg1,0.5976,0.6327
+Fruit juice,msc,0.3779,-0.3433

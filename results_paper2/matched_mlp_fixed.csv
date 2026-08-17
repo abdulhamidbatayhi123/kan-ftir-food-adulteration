@@ -1,0 +1,7 @@
+Food,Model,CV_R2_mean,CV_R2_sd
+Olive oil,KAN (published),0.8631,0.0358
+Olive oil,Parameter-matched MLP (577 params),0.8848,0.0084
+Coffee,KAN (published),0.925,0.0716
+Coffee,Parameter-matched MLP (1061 params),0.8946,0.0827
+Fruit juice,KAN (published),0.7619,0.0705
+Fruit juice,Parameter-matched MLP (817 params),0.765,0.1139
