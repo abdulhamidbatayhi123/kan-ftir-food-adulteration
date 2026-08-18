@@ -15,6 +15,7 @@ so no split leaks replicate scans. All scripts use fixed seeds and reproduce the
 | `paper2_rerun_stability.py` | `stability_*.csv`, `symbolic_cost.csv` | R1-C6 explanation stability |
 | `paper2_rerun_ablation.py` | `ablation_fixed.csv`, `matched_mlp_fixed.csv`, `kan_params.csv` | R1-C7 ablations, parameter-matched MLP |
 | `paper2_rerun_lod_ci.py` | `lod_ci_fixed.csv` | R3-C8 LOD/LOQ confidence intervals |
+| `paper2_p59_sensitivity.py` | `p59_sensitivity.csv` | sensitivity of the fruit-juice results to the disputed p59 composition entry |
 | `paper2_figs_diagrams.py` | methodology and validation diagrams | R2-C2, R1-C4 |
 | `paper2_figs_results.py` | all result figures | R1-C5/C6/C7, R3-C5, R3-C6 |
 | `build_revised_manuscript.py` | the revised manuscript `.docx` | — |
@@ -56,3 +57,10 @@ across seeds. Pruning does not select a stable sparse variable subset.
 **Cost of interpretability** (`symbolic_cost.csv`). Symbolic conversion cost no accuracy on any
 matrix; averaged over seeds it slightly improved held-out R² and, on fruit juice, halved the
 run-to-run spread.
+
+**p59 sensitivity** (`p59_sensitivity.csv`). The fruit-juice spreadsheet records sample p59 as 65 %
+orange juice; the sample-coding scheme followed by the other 54 samples implies 55 %, and 55 % is
+what the analysis uses (see `JUICE_CORRECTIONS` in `paper2/loaders.py`). Repeating the fruit-juice
+benchmark with the entry left at 65 % changes the grouped cross-validated R2 by 0.004 (PLS), 0.007
+(MLP) and 0.026 (KAN), all far inside the fold-to-fold standard deviations of 0.09-0.23. The raw
+spreadsheet is released unaltered.

@@ -1,0 +1,7 @@
+model,setting,mean,std
+KAN,p59 = 55 % (used in the paper),0.7036,0.1965
+KAN,p59 = 65 % (as recorded),0.6776,0.2258
+MLP,p59 = 55 % (used in the paper),0.7698,0.0934
+MLP,p59 = 65 % (as recorded),0.7769,0.0858
+PLS,p59 = 55 % (used in the paper),0.7208,0.088
+PLS,p59 = 65 % (as recorded),0.7244,0.0856
